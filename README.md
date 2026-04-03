@@ -1,0 +1,1 @@
+本仓库用于可视化一个二维的Rectified Flow.
